@@ -37,7 +37,7 @@
 <h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
 <br/>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=c,cpp,html,css,bootstrap,figma" /><br>
+    <img src="https://skillicons.dev/icons?i=html,css,manual testing,selenium,sql,java" /><br>
     <img src="https://skillicons.dev/icons?i=mysql,mongodb,js,nodejs,react,aws,gcp" /><br>
 </div>
 
