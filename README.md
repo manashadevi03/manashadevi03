@@ -4,17 +4,17 @@
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Manasha+Devi+D!;" />
 </h1>
 
-<h2 align="center">Proficient Full Stack Developer with a deep understanding of front-end and back-end technologies.</h2>
+<h2 align="center">Proficient Software Tester with a strong grasp of manual and automated testing methodologies, API validation, and defect tracking.</h2>
 
 <br/>
 
 <div align="center">
  
- 🔭 I’m currently working on **FullStack Projects**
+ 🔭 I’m currently working on **Automation Projects**
  
- 🌱 I’m currently learning **Node.js ,React.js ,AWS ,GCP**
+ 🌱 I’m currently learning **REST Assured ,Docker ,jMeter ,Cucumber**
 
-⚡ Fun fact **I'm a self-taught coder who learned by watching YouTube tutorials and throwing things at the wall until they stuck**
+⚡ Fun fact **I'm a self-taught tester who learned by watching YouTube tutorials and throwing things at the wall until they stuck**
 
  </div>
 
