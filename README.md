@@ -13,3 +13,13 @@ I test web, iOS and Android apps, their APIs and the data behind them.
 - **Skills:** manual testing, Postman, SQL, JIRA, JMeter, Git
 - **Learning:** Playwright, Cypress, Appium
 - **Open to:** QA, mobile, API and automation testing roles
+
+### AI projects
+
+- **LLM and AI agent testing:** fairness tests on LLM outputs with DeepEval and the Bias Metric
+- **Codeless browser testing agent:** designed to turn plain-English test steps into browser actions
+- **MCP server for test automation:** lets an LLM agent trigger test runs and check API status
+- **Automated test reporting pipeline:** n8n workflow designed to summarise failed runs and report to Slack
+- **AI chat application:** Java and Swing, with the OpenAI and Poe APIs (final-year project)
+
+[See the details in my portfolio](https://manashadevi03.github.io/Professional_portfolio/#ai)
